@@ -1,0 +1,50 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+.Python
+
+# IDE / editor folders
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln
+*.vs/
+
+# Databases
+database/*.db
+*.sqlite3
+*.db
+
+# Model weights and artifacts (generated dynamically)
+models/*.pkl
+models/deep_learning/
+
+# Reports and temporary files
+scratch/*.csv
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Local launch shortcuts
+ApexCart.url
+
+# Local environment files
+*.env
+.env.*
+
+# Dependency artifacts
+pip-wheel-metadata/
+*.egg-info/
+build/
+dist/
